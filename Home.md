@@ -9,6 +9,6 @@ The language is, in my mind, an "executable dictionary"; Basically, it presents 
 
 The syntax is ultra spare, as is common with concatenative languages;
 
-[a literal]      #that will be pushed onto the stack
-@named.value     #name the top of stack
-named.value!     #retrieve and then evaluate the TOS. (two operations!)
+> [a literal]      #that will be pushed onto the stack
+> @named.value     #name the top of stack
+> named.value!     #retrieve and then evaluate the TOS. (two operations!)
