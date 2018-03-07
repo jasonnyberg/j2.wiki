@@ -1,3 +1,5 @@
+![minus.png](https://raw.githubusercontent.com/jasonnyberg/j2/master/minus.png)
+
 Welcome to my j2 project wiki!
 
 "j2" is the placeholder name for the 2nd generation of a concatenative programming language I've been working on for a decade or so... The first generation was called "jli" for "Jason's command-line interface", where I embodied my collected thoughts on bash, lisp, forth, joy, factor, and many other influences.
