@@ -210,5 +210,4 @@ A complete sample session demonstrating this:
 
 ...which results in:
 
-image::https://github.com/jasonnyberg/j2/blob/master/teststruct.png[teststruct]
-
+![teststruct](https://github.com/jasonnyberg/j2/blob/master/teststruct.png)
