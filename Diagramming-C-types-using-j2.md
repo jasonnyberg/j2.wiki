@@ -52,7 +52,7 @@ A complete sample session demonstrating this:
         cleaning up and linking types to pointers
         traversing module
 
-        j2> loadlib([test/build/libtestlib.so])
+        j2> loadlib([test/build/libtestlib.so]) @testlib
 
         conflict for "char": DW_TAG_typedef (00000144) "(null)" vs. (installed)  DW_TAG_base_type (000001e5) "char"
         conflict for "int": DW_TAG_typedef (00000135) "(null)" vs. (installed)  DW_TAG_base_type (000001c6) "int"
@@ -60,7 +60,7 @@ A complete sample session demonstrating this:
         conflict for "sizetype": DW_TAG_typedef (0000013f) "(null)" vs. (installed)  DW_TAG_base_type (000001de) "sizetype"
         conflict for "int": DW_TAG_typedef (00000193) "(null)" vs. (installed)  DW_TAG_base_type (000001c6) "int"
 
-        j2> <teststruct stack!>
+        j2> testlib.teststruct stack!
 
         VMRES_STACK
          <null>
